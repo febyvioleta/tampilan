@@ -1,0 +1,110 @@
+/* PAGE */
+
+.edit-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+
+/* CARD */
+
+.edit-card {
+  background: #fff;
+  width: 100%;
+  max-width: 800px;
+
+  padding: 32px;
+  border-radius: 18px;
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+
+/* TITLE */
+
+.edit-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #0f172a;
+}
+
+
+/* FORM GRID */
+
+.edit-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+
+/* INPUT */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #475569;
+}
+
+.form-group input {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+
+/* ERROR */
+
+.form-error {
+  grid-column: span 2;
+  color: #dc2626;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+
+/* BUTTON */
+
+.save-btn {
+  grid-column: span 2;
+
+  margin-top: 20px;
+
+  background: linear-gradient(135deg,#22c55e,#16a34a);
+  color: white;
+
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  opacity: 0.9;
+}
+
+.save-btn:disabled {
+  opacity: 0.6;
+}

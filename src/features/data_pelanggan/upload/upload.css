@@ -1,0 +1,75 @@
+/* ===== PAGE ===== */
+.upload-page {
+  min-height: 100vh;
+  background: #f4f6fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== CARD ===== */
+.upload-card {
+  width: 600px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* ===== TITLE ===== */
+.upload-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #0f172a;
+}
+
+/* ===== DROP AREA ===== */
+.drop-area {
+  border: 2px dashed #6d7cff;
+  border-radius: 16px;
+  padding: 40px;
+  margin-bottom: 25px;
+  background: #f8f9ff;
+}
+
+.drop-area p {
+  margin-bottom: 15px;
+  color: #475569;
+}
+
+/* ===== BROWSE BUTTON ===== */
+.browse-btn {
+  background: linear-gradient(135deg, #6d7cff, #7c3aed);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.browse-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+.upload-btn {
+  background: linear-gradient(135deg, #34d399, #10b981);
+  color: white;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.upload-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
